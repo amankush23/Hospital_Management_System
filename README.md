@@ -23,14 +23,8 @@ This a a website, where we can control all the management related to a hospital 
 
 ## Deployment
 
-- **Client**  (Netlify)
-- **Server** - (Cyclic)
-
-## Credentials
-
-ID - 100
-
-Password - masai
+- **Client**  (Versal)
+- **Server** - (Render)
 
 ## Features
 
