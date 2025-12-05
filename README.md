@@ -1,31 +1,3 @@
-
-## To Run Locally
-
-Clone the project
-
-```bash
-  git clone https://github.com/piyush-agrawal6/Hospital-Management-System.git
-```
-
-Go to the project directory
-
-```bash
-  cd Hospital-Management-System
-```
-
-Install dependencies
-
-```bash
-  npm install
-```
-
-Start the server
-
-```bash
-  npm run start
-```
-
-
 # Hospital Management System
 
 This a a website, where we can control all the management related to a hospital online, like admitting patient, booking bed, booking ambulance, managing payment and more.
