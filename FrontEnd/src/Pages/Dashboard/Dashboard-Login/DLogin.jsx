@@ -47,7 +47,7 @@ const DLogin = () => {
       if (placement === "Nurse") {
         let data = {
           ...formvalue,
-          nurseID: formvalue.ID,
+          nurseID: Number(formvalue.ID),
         };
         dispatch(NurseLogin(data)).then((res) => {
           if (res.message === "Successful") {
@@ -69,7 +69,7 @@ const DLogin = () => {
       } else if (placement === "Doctor") {
         let data = {
           ...formvalue,
-          docID: formvalue.ID,
+          docID: Number(formvalue.ID),
         };
         console.log(data);
         dispatch(DoctorLogin(data)).then((res) => {
@@ -93,7 +93,7 @@ const DLogin = () => {
       } else if (placement === "Admin") {
         let data = {
           ...formvalue,
-          adminID: formvalue.ID,
+          adminID: Number(formvalue.ID),
         };
         dispatch(AdminLogin(data)).then((res) => {
           if (res.message === "Successful") {
