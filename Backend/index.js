@@ -1,3 +1,6 @@
+
+
+
 const express = require("express");
 const { connection } = require("./configs/db");
 require("dotenv").config();
@@ -36,7 +39,8 @@ app.use("/payments", paymentRouter);
 app.use("/prescriptions", prescriptionRouter);
 app.use("/reports", reportRouter);
 
-app.listen(process.env.port, async () => {
+app.listen(process.env.PORT, async () => {
+
   try {
     await connection;
     console.log("Connected to DB");
